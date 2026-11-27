@@ -43,6 +43,8 @@ Open http://localhost:4173. Preview binds only to 127.0.0.1 and injects a local 
 
 ## Tests
 
+Browser QA evidence and limits: [QA_REPORT.md](QA_REPORT.md). For isolated two-member/admin browser testing, run `node scripts/qa-preview.mjs` after building; it starts loopback-only ports 4181–4183 with ephemeral data and generates a synthetic PNG fixture under ignored `.local/qa/`. This test-only identity server is never included in the deployed Worker.
+
 The Node test suite exercises the actual Worker API against an SQLite adapter implementing the D1 operations used by the app. Coverage includes authentication, cross-origin write rejection, age/consent checks, Arabic persistence, profile updates, reciprocal preferences, visibility, mutual matching, participant access, bilateral blocking, saved data isolation, reports, deletion, demo isolation and no-store response headers. These tests do not replace browser QA or Cloudflare-specific integration testing.
 
 ## API

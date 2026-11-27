@@ -121,3 +121,21 @@ Append-only history of plans, implementation, validation, deployment and access 
 - Validation: Build completed; this entry does not imply tests, browser QA, deployment or push succeeded.
 - Deployment/synchronization: No deployment performed by the build. Agent must synchronize source and records to GitHub.
 - Source base revision: c64021dbad4ccfbf82bd2ba5c9375180bdd147d9; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0014 — Bilingual desktop and mobile browser QA completed
+
+- Date/time: 2026-11-27 07:04:50 America/Los_Angeles.
+- Type: test.
+- Scope/outcome: Completed isolated two-member and admin browser workflow in English and Arabic: profiles, PNG/JPEG uploads, approval/rejection, mutual matching, cross-session messaging and persistence. Rechecked narrow headers, draft preservation and review updates. Added QA_REPORT with measured results and limits.
+- Validation: 36 automated tests passed. Desktop member chat measured 1280px; phone member flow 390px; narrow admin 320px in both languages without horizontal overflow. JPEG displayed 160x120 and retained unsaved profile draft. Browser interruption recovered; no live member data changed.
+- Deployment/synchronization: Source fixes pushed to GitHub at 1d3891d38b9b8eb7fd65362c435e16b881d2fa97. Private hosting deployment and final record synchronization follow. Real invited-account/provider-backed end-to-end tests remain outstanding.
+- Source base revision: c64021dbad4ccfbf82bd2ba5c9375180bdd147d9; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0015 — Sites version 4 deployed and smoke checked
+
+- Date/time: 2026-11-27 07:08:48 America/Los_Angeles.
+- Type: deployment.
+- Scope/outcome: Published the bilingual QA corrections and verified the live owner dashboard in English and Arabic. Updated current status and the detailed QA report.
+- Validation: Native deployment succeeded; live 390px dashboard measured 375px document width in both languages; localized titles and owner moderation access verified. 36 automated tests passed. Isolated browser workflows passed; real invited-account/live-provider flows and physical devices remain untested.
+- Deployment/synchronization: Sites version 4, source cbaaf35736736358bdb7951120cf865545ff21b1, deployment appgdep_6b099c9e134c8191969aa1f83865d04f. Existing invitation-only audience preserved. Final records are synchronized to GitHub with this update.
+- Source base revision: cbaaf35736736358bdb7951120cf865545ff21b1; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.

@@ -1,17 +1,17 @@
 # MuslimMate — Current Status
 
-Updated: 2026-11-27 06:50:01 (America/Los_Angeles).
+Updated: 2026-11-27 07:08:48 (America/Los_Angeles).
 
 ## Current release
 
 - Stage: Invitation-only beta; no public registration or billing.
 - Site: https://muslimmate-mvp.mah-malik-0485.chatgpt.site/
 - Administration: Same Site at /#admin; existing site-owner account only via ADMIN_EMAILS secret.
-- Hosting: Sites version 3, successfully deployed on 2026-11-27; runtime environment revision 1.
-- Deployed source revision: 8850e34bf623b89678887478fa8cec538ff7db90 in the Sites source repository.
+- Hosting: Sites version 4, successfully deployed on 2026-11-27; runtime environment revision 1. Deployment: appgdep_6b099c9e134c8191969aa1f83865d04f.
+- Deployed source revision: cbaaf35736736358bdb7951120cf865545ff21b1 in the Sites source repository.
 - Access: Custom allowlist, owner plus two external viewers; no external editors. Email delivery/acceptance not verified. Do not publish invitee identities here.
 - GitHub: https://github.com/rankint360/MuslimMate; main branch. Initial import verified at 2c96a4aec0b661b61718b6fec5e1b3c23e2f4da2, containing all 25 project source/configuration/test/documentation files. The latest sync record accompanies the follow-up status commit; its own commit is available in GitHub history.
-- This documentation/workflow update does not alter the hosted app or require redeployment.
+- Current source update: bilingual browser QA corrections built, synchronized to GitHub at 1d3891d38b9b8eb7fd65362c435e16b881d2fa97, and published as Sites version 4. This status, QA report and deployment record accompany the final documentation sync; no further application build was needed.
 
 ## Implemented
 
@@ -31,10 +31,11 @@ Updated: 2026-11-27 06:50:01 (America/Los_Angeles).
 
 ## Validation and limits
 
-- Latest checks: 32 automated tests passed again for the records/workflow update; Worker build and generated server syntax check succeeded. Automatic build recording verified by MM-0007.
+- Latest checks: 36 automated tests passed for the bilingual QA corrections; Worker builds succeeded with automatic records MM-0011 and MM-0013. See QA_REPORT.md for the browser matrix and limitations.
 - Database: D1 binding DB with profiles, interests, matches, messages, blocks, saved_profiles, reports, photos and moderation_actions.
-- Media: R2 binding BUCKET. Hosted deployment and DB migrations succeeded; a real group upload/match/chat session has not been independently observed.
-- Browser automation failed during the initial build; visual/mobile/browser QA and live multi-user testing remain unverified. Render/unit tests are not a substitute.
+- Media: R2 binding BUCKET. Hosted deployment and DB migrations previously succeeded. Actual PNG and JPEG browser uploads, review and private-photo behavior were exercised against an isolated Worker with local database/bucket adapters; the live Cloudflare member workflow remains unverified.
+- Browser QA: English and Arabic desktop layouts inspected; phone-width flows at 390px and narrow admin at 320px checked. Isolated two-member/admin profile, photo review, matching and bidirectional messaging workflow passed, including message reload persistence. Fixed header overflow, language-switch draft loss and stale review UI. This is responsive-browser testing, not physical-device/cross-browser certification or real invited-account login testing.
+- Live post-deployment smoke: authenticated owner dashboard loaded from version 4; English/Arabic titles and 390px layout checked. Document width was 375px in the 390px viewport for both languages, with no horizontal overflow. Queues remained empty; no live member fixtures were created. Language and viewport overrides were restored after testing.
 - Age is self-declared. No phone/identity verification, payment processor, subscriptions, family invitations, video/voice or native mobile app.
 - Reports appear in the dashboard; no automated staff notifications, emergency service or guaranteed response time. Queues are bounded for a small group.
 - Country/language filtering uses entered text rather than canonical locale catalogs. Ranking is recent profile update order, not an AI compatibility score.
@@ -43,8 +44,8 @@ Updated: 2026-11-27 06:50:01 (America/Los_Angeles).
 
 1. Invitees sign in with their exact invited account, create profiles and optionally upload photos.
 2. Owner reviews and approves profiles/photos in Moderation. New profile edits return the profile to pending.
-3. Test reciprocal interests, messages, photo visibility, blocking, reports and deletion using intentional test data.
-4. Verify English/Arabic layouts and mobile behavior in a working browser and record results.
+3. Repeat the locally verified upload/approval/matching/messaging workflow with the two real invited accounts against live D1/R2; verify invitation acceptance and provider-backed persistence.
+4. Complete physical-phone, camera, virtual-keyboard, Safari/Firefox and accessibility checks. Local browser results are recorded in QA_REPORT.md.
 5. Address any beta findings before expanding invitations.
 6. Before public launch: independent security/privacy/legal review; age assurance; recovery and backup drills covering D1 and R2; expanded moderation operations and abuse controls; payment eligibility if monetizing.
 
@@ -55,10 +56,10 @@ Read AGENTS.md and RECORD_REGISTER.md. `npm run build` records success/failure a
 <!-- latest-update:start -->
 ## Latest recorded update
 
-MM-0013 — Worker build succeeded
+MM-0015 — Sites version 4 deployed and smoke checked
 
-- Time: 2026-11-27 06:50:01 America/Los_Angeles.
-- Outcome: Generated the bilingual app and embedded Worker artifact with the current source. Build output is reproducible and ignored in Git.
-- Validation: Build completed; this entry does not imply tests, browser QA, deployment or push succeeded.
-- Deployment/synchronization: No deployment performed by the build. Agent must synchronize source and records to GitHub.
+- Time: 2026-11-27 07:08:48 America/Los_Angeles.
+- Outcome: Published the bilingual QA corrections and verified the live owner dashboard in English and Arabic. Updated current status and the detailed QA report.
+- Validation: Native deployment succeeded; live 390px dashboard measured 375px document width in both languages; localized titles and owner moderation access verified. 36 automated tests passed. Isolated browser workflows passed; real invited-account/live-provider flows and physical devices remain untested.
+- Deployment/synchronization: Sites version 4, source cbaaf35736736358bdb7951120cf865545ff21b1, deployment appgdep_6b099c9e134c8191969aa1f83865d04f. Existing invitation-only audience preserved. Final records are synchronized to GitHub with this update.
 <!-- latest-update:end -->
