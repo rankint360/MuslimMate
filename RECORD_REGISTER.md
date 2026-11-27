@@ -139,3 +139,12 @@ Append-only history of plans, implementation, validation, deployment and access 
 - Validation: Native deployment succeeded; live 390px dashboard measured 375px document width in both languages; localized titles and owner moderation access verified. 36 automated tests passed. Isolated browser workflows passed; real invited-account/live-provider flows and physical devices remain untested.
 - Deployment/synchronization: Sites version 4, source cbaaf35736736358bdb7951120cf865545ff21b1, deployment appgdep_6b099c9e134c8191969aa1f83865d04f. Existing invitation-only audience preserved. Final records are synchronized to GitHub with this update.
 - Source base revision: cbaaf35736736358bdb7951120cf865545ff21b1; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0016 — Live invited-account test prepared; awaiting participant sign-in
+
+- Date/time: 2026-11-27 07:58:46 America/Los_Angeles.
+- Type: plan.
+- Scope/outcome: Reconfirmed version 4, private owner-plus-two-viewer access and the owner moderation browser session. Added a guided live desktop/physical-phone test matrix with separate account sessions, uploads, approval, matching, messaging, persistence and bilingual checks.
+- Validation: Invitation grants and owner session observed. Neither invited account is authenticated in a separate connected browser session. Participant login and physical-phone results are required; no live member-flow pass is claimed.
+- Deployment/synchronization: Documentation only; no application build, deployment or access change. Existing 36-test baseline retained without rerunning unchanged tests. Checklist, Record Register and STATUS are synchronized to GitHub before authentication handoff.
+- Source base revision: 15aa3d96f75d7f3363455b0ce35af1c3cf6024c3; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.

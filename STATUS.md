@@ -1,6 +1,6 @@
 # MuslimMate — Current Status
 
-Updated: 2026-11-27 07:08:48 (America/Los_Angeles).
+Updated: 2026-11-27 07:58:46 (America/Los_Angeles).
 
 ## Current release
 
@@ -42,6 +42,8 @@ Updated: 2026-11-27 07:08:48 (America/Los_Angeles).
 
 ## Next actions
 
+Live invited-account run initiated: see LIVE_TEST_PLAN.md. Sites version 4/custom access and the owner browser session were reconfirmed. Waiting for account holders to sign in as separate desktop and physical-phone sessions; upload/approval/matching/messaging on live services are not yet passed. Prior local/browser results remain the baseline, not evidence of this run.
+
 1. Invitees sign in with their exact invited account, create profiles and optionally upload photos.
 2. Owner reviews and approves profiles/photos in Moderation. New profile edits return the profile to pending.
 3. Repeat the locally verified upload/approval/matching/messaging workflow with the two real invited accounts against live D1/R2; verify invitation acceptance and provider-backed persistence.
@@ -56,10 +58,10 @@ Read AGENTS.md and RECORD_REGISTER.md. `npm run build` records success/failure a
 <!-- latest-update:start -->
 ## Latest recorded update
 
-MM-0015 — Sites version 4 deployed and smoke checked
+MM-0016 — Live invited-account test prepared; awaiting participant sign-in
 
-- Time: 2026-11-27 07:08:48 America/Los_Angeles.
-- Outcome: Published the bilingual QA corrections and verified the live owner dashboard in English and Arabic. Updated current status and the detailed QA report.
-- Validation: Native deployment succeeded; live 390px dashboard measured 375px document width in both languages; localized titles and owner moderation access verified. 36 automated tests passed. Isolated browser workflows passed; real invited-account/live-provider flows and physical devices remain untested.
-- Deployment/synchronization: Sites version 4, source cbaaf35736736358bdb7951120cf865545ff21b1, deployment appgdep_6b099c9e134c8191969aa1f83865d04f. Existing invitation-only audience preserved. Final records are synchronized to GitHub with this update.
+- Time: 2026-11-27 07:58:46 America/Los_Angeles.
+- Outcome: Reconfirmed version 4, private owner-plus-two-viewer access and the owner moderation browser session. Added a guided live desktop/physical-phone test matrix with separate account sessions, uploads, approval, matching, messaging, persistence and bilingual checks.
+- Validation: Invitation grants and owner session observed. Neither invited account is authenticated in a separate connected browser session. Participant login and physical-phone results are required; no live member-flow pass is claimed.
+- Deployment/synchronization: Documentation only; no application build, deployment or access change. Existing 36-test baseline retained without rerunning unchanged tests. Checklist, Record Register and STATUS are synchronized to GitHub before authentication handoff.
 <!-- latest-update:end -->
