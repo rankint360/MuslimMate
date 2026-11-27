@@ -13,3 +13,16 @@ test('preview conversation renders separately from real matches',()=>{const c=cl
 test('admin dashboard is role-gated and renders review queues in both languages',()=>{const c=client();c.run("state.page='admin';render()");assert.ok(c.root.innerHTML.includes('available to administrators only'));for(const language of ['en','ar']){c.run(`lang='${language}';state.admin=true;state.adminData={profiles:[],photos:[],reports:[],actions:[]};render()`);assert.ok(c.root.innerHTML.includes('data-admin-tab="photosQueue"'));assert.ok(!c.root.innerHTML.includes('undefined'));}});
 test('uploaded photos use authenticated routes and pending profile notices are displayed',()=>{const c=client();assert.ok(c.run("portrait({name:'A',photo_id:'photo-id'})").includes('/api/photos/photo-id'));c.run("state.profile={name:'A',age:28,languages:[],moderation_status:'pending',visible:true};state.page='profile';render()");assert.ok(c.root.innerHTML.includes('photo-form'));assert.ok(c.root.innerHTML.includes('Pending review'));});
 test('opening the admin route directly starts loading its queues',()=>{const c=client();c.run("state.admin=true;state.adminData=null;state.page='admin';render()");assert.equal(c.run('state.adminLoading'),true);});
+test('admin page title follows the selected language',()=>{const c=client();c.run("state.page='admin';lang='ar';render()");assert.equal(c.run('document.title'),'مسلم ميت · الإشراف');c.run("lang='en';render()");assert.equal(c.run('document.title'),'MuslimMate · Moderation');});
+test('language rerender restores text, select and consent inputs without sending them',()=>{const c=client();c.run(`
+const fields=[{id:'name',name:'name',type:'text',value:'مسودة اسم',form:{id:'profile-form'}},{id:'seeking',name:'seeking',type:'select-one',value:'woman',form:{id:'profile-form'}},{id:'',name:'consent',type:'checkbox',value:'on',checked:true,form:{id:'profile-form'}}];
+document.querySelectorAll=()=>fields;
+const snapshot=captureInputState();
+const recreated={name:{value:''},seeking:{value:'man'},'profile-form':{elements:{namedItem:()=>({})}}};const consentControl={checked:false};recreated['profile-form'].elements.namedItem=()=>consentControl;
+document.getElementById=id=>recreated[id];restoreInputState(snapshot);
+`);assert.equal(c.run('recreated.name.value'),'مسودة اسم');assert.equal(c.run('recreated.seeking.value'),'woman');assert.equal(c.run('consentControl.checked'),true);});
+test('review refresh on profile updates status without rerendering the edit form',async()=>{const c=client();const html=await c.run(`(async()=>{
+state.authenticated=true;state.page='profile';state.profile={name:'A',age:28,languages:[],moderation_status:'pending'};
+const bannerNode={outerHTML:''};document.querySelector=s=>s==='.review-banner'?bannerNode:null;
+refreshState=async()=>{state.profile.moderation_status='approved';};await refreshMemberUI();return bannerNode.outerHTML;
+})()`);assert.ok(html.includes('Your profile is approved'));});

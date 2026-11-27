@@ -85,3 +85,39 @@ Append-only history of plans, implementation, validation, deployment and access 
 - Validation: Remote main confirmed at 2c96a4aec0b661b61718b6fec5e1b3c23e2f4da2; remote tree is complete with 25 files. All 32 tests, Worker build and generated syntax check passed. Automatic MM-0007 build entry verified.
 - Deployment/synchronization: GitHub import succeeded. This follow-up record and refreshed STATUS are committed together next. Hosted Sites version 3 and private test-group access are unchanged.
 - Source base revision: 8850e34bf623b89678887478fa8cec538ff7db90; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0010 — Bilingual browser QA findings and corrections
+
+- Date/time: 2026-11-27 06:47:46 America/Los_Angeles.
+- Type: code.
+- Scope/outcome: Reproduced mobile admin-header overflow, unsent-message loss on language switching and stale profile review status. Added isolated three-session browser QA harness; corrected responsive header, form/message draft preservation, review refresh, Arabic admin title, avatar labels, mixed-direction message bubbles and stable same-second message order.
+- Validation: Live read-only English/Arabic desktop/mobile dashboard checks succeeded. Local browser profile creation, PNG uploads, admin profile/photo approval, mutual matching, bidirectional Arabic/English messaging and reload persistence succeeded on the prior build. All 36 automated checks now pass; final browser recheck is pending.
+- Deployment/synchronization: Fixes are local; hosted release remains Sites version 3. Build, GitHub synchronization and deployment follow.
+- Source base revision: c64021dbad4ccfbf82bd2ba5c9375180bdd147d9; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0011 — Worker build succeeded
+
+- Date/time: 2026-11-27 06:47:47 America/Los_Angeles.
+- Type: build.
+- Scope/outcome: Generated the bilingual app and embedded Worker artifact with the current source. Build output is reproducible and ignored in Git.
+- Validation: Build completed; this entry does not imply tests, browser QA, deployment or push succeeded.
+- Deployment/synchronization: No deployment performed by the build. Agent must synchronize source and records to GitHub.
+- Source base revision: c64021dbad4ccfbf82bd2ba5c9375180bdd147d9; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0012 — Preserve profile drafts during photo updates
+
+- Date/time: 2026-11-27 06:49:59 America/Los_Angeles.
+- Type: code.
+- Scope/outcome: Browser testing confirmed a successful replacement upload reset an unrelated unsaved occupation field. Photo upload and removal now restore only profile-form inputs while resetting the completed upload form.
+- Validation: First fix set passed bilingual 320px/390px header checks, draft language switching, review-reason refresh without edit loss, and tester moderation denial. Existing automated checks passed; final photo-form browser recheck follows.
+- Deployment/synchronization: Second local correction; no live member data modified. Hosted release remains version 3.
+- Source base revision: c64021dbad4ccfbf82bd2ba5c9375180bdd147d9; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0013 — Worker build succeeded
+
+- Date/time: 2026-11-27 06:50:01 America/Los_Angeles.
+- Type: build.
+- Scope/outcome: Generated the bilingual app and embedded Worker artifact with the current source. Build output is reproducible and ignored in Git.
+- Validation: Build completed; this entry does not imply tests, browser QA, deployment or push succeeded.
+- Deployment/synchronization: No deployment performed by the build. Agent must synchronize source and records to GitHub.
+- Source base revision: c64021dbad4ccfbf82bd2ba5c9375180bdd147d9; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.

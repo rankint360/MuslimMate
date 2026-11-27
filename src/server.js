@@ -141,7 +141,7 @@ export default {async fetch(request,env){
     }
     if(path==='/api/messages'&&request.method==='GET'){
       const mid=clean(url.searchParams.get('match'),100);await authorizedMatch(mid);
-      const rows=await all('SELECT id,sender,body,created_at FROM (SELECT * FROM messages WHERE match_id=? ORDER BY created_at DESC,rowid DESC LIMIT 200) ORDER BY created_at ASC',mid);
+      const rows=await all('SELECT id,sender,body,created_at FROM (SELECT rowid AS seq,* FROM messages WHERE match_id=? ORDER BY created_at DESC,rowid DESC LIMIT 200) ORDER BY created_at ASC,seq ASC',mid);
       return json({messages:rows.map(m=>({...m,mine:m.sender===uid,sender:undefined}))});
     }
     if(path==='/api/messages'&&request.method==='POST'){
