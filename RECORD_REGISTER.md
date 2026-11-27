@@ -76,3 +76,12 @@ Append-only history of plans, implementation, validation, deployment and access 
 - Validation: All 32 automated checks passed; Worker build and generated server syntax check succeeded; MM-0007 was automatically appended and STATUS.md refreshed.
 - Deployment/synchronization: Hosted version 3 is unchanged. Initial GitHub import is pending.
 - Source base revision: 8850e34bf623b89678887478fa8cec538ff7db90; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.
+
+## MM-0009 — GitHub source import verified
+
+- Date/time: 2026-11-27 05:56:05 America/Los_Angeles.
+- Type: sync.
+- Scope/outcome: Imported all 25 project source, configuration, migration, test and record files to rankint360/MuslimMate main. Added the Record Register, STATUS, full plan and standing per-update synchronization instructions.
+- Validation: Remote main confirmed at 2c96a4aec0b661b61718b6fec5e1b3c23e2f4da2; remote tree is complete with 25 files. All 32 tests, Worker build and generated syntax check passed. Automatic MM-0007 build entry verified.
+- Deployment/synchronization: GitHub import succeeded. This follow-up record and refreshed STATUS are committed together next. Hosted Sites version 3 and private test-group access are unchanged.
+- Source base revision: 8850e34bf623b89678887478fa8cec538ff7db90; working-tree changes before this record: yes. This base revision alone does not identify uncommitted changes.

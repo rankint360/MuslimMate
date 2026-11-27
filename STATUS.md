@@ -1,6 +1,6 @@
 # MuslimMate — Current Status
 
-Updated: 2026-11-27 05:54:14 (America/Los_Angeles).
+Updated: 2026-11-27 05:56:05 (America/Los_Angeles).
 
 ## Current release
 
@@ -10,7 +10,7 @@ Updated: 2026-11-27 05:54:14 (America/Los_Angeles).
 - Hosting: Sites version 3, successfully deployed on 2026-11-27; runtime environment revision 1.
 - Deployed source revision: 8850e34bf623b89678887478fa8cec538ff7db90 in the Sites source repository.
 - Access: Custom allowlist, owner plus two external viewers; no external editors. Email delivery/acceptance not verified. Do not publish invitee identities here.
-- GitHub: https://github.com/rankint360/MuslimMate; main branch. Initial source synchronization is being established by this update; see the latest sync register entry for its observed outcome.
+- GitHub: https://github.com/rankint360/MuslimMate; main branch. Initial import verified at 2c96a4aec0b661b61718b6fec5e1b3c23e2f4da2, containing all 25 project source/configuration/test/documentation files. The latest sync record accompanies the follow-up status commit; its own commit is available in GitHub history.
 - This documentation/workflow update does not alter the hosted app or require redeployment.
 
 ## Implemented
@@ -31,7 +31,7 @@ Updated: 2026-11-27 05:54:14 (America/Los_Angeles).
 
 ## Validation and limits
 
-- Latest application check baseline: 32 automated tests passed before Sites version 3 publication.
+- Latest checks: 32 automated tests passed again for the records/workflow update; Worker build and generated server syntax check succeeded. Automatic build recording verified by MM-0007.
 - Database: D1 binding DB with profiles, interests, matches, messages, blocks, saved_profiles, reports, photos and moderation_actions.
 - Media: R2 binding BUCKET. Hosted deployment and DB migrations succeeded; a real group upload/match/chat session has not been independently observed.
 - Browser automation failed during the initial build; visual/mobile/browser QA and live multi-user testing remain unverified. Render/unit tests are not a substitute.
@@ -55,10 +55,10 @@ Read AGENTS.md and RECORD_REGISTER.md. `npm run build` records success/failure a
 <!-- latest-update:start -->
 ## Latest recorded update
 
-MM-0008 — Records workflow validated
+MM-0009 — GitHub source import verified
 
-- Time: 2026-11-27 05:54:14 America/Los_Angeles.
-- Outcome: Added backfilled history, current status, full plan, standing GitHub instructions and automatic build records.
-- Validation: All 32 automated checks passed; Worker build and generated server syntax check succeeded; MM-0007 was automatically appended and STATUS.md refreshed.
-- Deployment/synchronization: Hosted version 3 is unchanged. Initial GitHub import is pending.
+- Time: 2026-11-27 05:56:05 America/Los_Angeles.
+- Outcome: Imported all 25 project source, configuration, migration, test and record files to rankint360/MuslimMate main. Added the Record Register, STATUS, full plan and standing per-update synchronization instructions.
+- Validation: Remote main confirmed at 2c96a4aec0b661b61718b6fec5e1b3c23e2f4da2; remote tree is complete with 25 files. All 32 tests, Worker build and generated syntax check passed. Automatic MM-0007 build entry verified.
+- Deployment/synchronization: GitHub import succeeded. This follow-up record and refreshed STATUS are committed together next. Hosted Sites version 3 and private test-group access are unchanged.
 <!-- latest-update:end -->
